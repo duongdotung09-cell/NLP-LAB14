@@ -1,0 +1,2 @@
+A,B,only_A_correct,only_B_correct,chi2,p_value
+TF-IDF word + LR,DistilBERT fine-tuned (seed 1),61,152,38.028169014084504,6.973058030452418e-10

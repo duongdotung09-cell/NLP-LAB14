@@ -1,0 +1,7 @@
+model,lr,seed,best_epoch,val_macro_f1
+DistilBERT pretrained,2e-05,1,3,0.912366372769466
+DistilBERT pretrained,5e-05,1,3,0.9219700924098947
+DistilBERT pretrained,0.0001,1,3,0.9184722552551347
+DistilBERT scratch,2e-05,1,3,0.619093327786621
+DistilBERT scratch,5e-05,1,3,0.8802136415500645
+DistilBERT scratch,0.0001,1,3,0.873450449563589

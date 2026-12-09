@@ -1,0 +1,4 @@
+split,n,sadness,joy,love,anger,fear,surprise
+train,16000,4666,5362,1304,2159,1937,572
+validation,2000,550,704,178,275,212,81
+test,2000,581,695,159,275,224,66

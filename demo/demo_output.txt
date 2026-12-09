@@ -1,0 +1,39 @@
+Input      : i feel so alone since my best friend moved away
+Prediction : sadness  (confidence 0.999)
+Top-3      : sadness 0.999, fear 0.000, anger 0.000
+Baseline   : sadness  (TF-IDF + LR, confidence 0.728)
+
+Input      : i am thrilled that my application was finally accepted
+Prediction : joy  (confidence 0.996)
+Top-3      : joy 0.996, love 0.003, anger 0.000
+Baseline   : joy  (TF-IDF + LR, confidence 0.718)
+
+Input      : i feel really loved when my mom calls me every sunday
+Prediction : love  (confidence 0.996)
+Top-3      : love 0.996, joy 0.003, sadness 0.000
+Baseline   : love  (TF-IDF + LR, confidence 0.229)
+
+Input      : i am so annoyed that the bus was late again this morning
+Prediction : anger  (confidence 0.998)
+Top-3      : anger 0.998, fear 0.001, sadness 0.001
+Baseline   : anger  (TF-IDF + LR, confidence 0.645)
+
+Input      : i feel nervous about the interview tomorrow
+Prediction : fear  (confidence 0.998)
+Top-3      : fear 0.998, anger 0.000, sadness 0.000
+Baseline   : fear  (TF-IDF + LR, confidence 0.968)
+
+Input      : i was shocked to find out that i had won the competition
+Prediction : surprise  (confidence 0.656)
+Top-3      : surprise 0.656, joy 0.292, anger 0.037
+Baseline   : surprise  (TF-IDF + LR, confidence 0.770)
+
+Input      : i dont feel happy at all about how things turned out
+Prediction : joy  (confidence 0.999)
+Top-3      : joy 0.999, love 0.000, sadness 0.000
+Baseline   : joy  (TF-IDF + LR, confidence 0.545)
+
+Input      : i feel like i should be grateful but honestly i am just tired
+Prediction : joy  (confidence 0.758)
+Top-3      : joy 0.758, love 0.234, sadness 0.005
+Baseline   : sadness  (TF-IDF + LR, confidence 0.292)

@@ -1,0 +1,31 @@
+representation,C,class_weight,val_macro_f1
+TF-IDF word 1-2gram + LR,0.3,none,0.4957096842309672
+TF-IDF word 1-2gram + LR,0.3,balanced,0.8148354846429022
+TF-IDF word 1-2gram + LR,1.0,none,0.7545518082989427
+TF-IDF word 1-2gram + LR,1.0,balanced,0.8484083416993594
+TF-IDF word 1-2gram + LR,3.0,none,0.823216850779184
+TF-IDF word 1-2gram + LR,3.0,balanced,0.8608789873433208
+TF-IDF word 1-2gram + LR,10.0,none,0.8446726190249265
+TF-IDF word 1-2gram + LR,10.0,balanced,0.858620891973791
+TF-IDF word 1-2gram + LR,30.0,none,0.8481847648923743
+TF-IDF word 1-2gram + LR,30.0,balanced,0.8538166871885876
+TF-IDF char 2-5gram + LR,0.3,none,0.681778355883226
+TF-IDF char 2-5gram + LR,0.3,balanced,0.8086998455360432
+TF-IDF char 2-5gram + LR,1.0,none,0.8001936286343132
+TF-IDF char 2-5gram + LR,1.0,balanced,0.8385241201605284
+TF-IDF char 2-5gram + LR,3.0,none,0.8380422254545826
+TF-IDF char 2-5gram + LR,3.0,balanced,0.8510939317879034
+TF-IDF char 2-5gram + LR,10.0,none,0.8404825751386643
+TF-IDF char 2-5gram + LR,10.0,balanced,0.8476513522426421
+TF-IDF char 2-5gram + LR,30.0,none,0.8411342374514076
+TF-IDF char 2-5gram + LR,30.0,balanced,0.8443089839314822
+MiniLM sentence embedding (frozen) + LR,0.3,none,0.5628153900118175
+MiniLM sentence embedding (frozen) + LR,0.3,balanced,0.580340621058412
+MiniLM sentence embedding (frozen) + LR,1.0,none,0.6111689566586861
+MiniLM sentence embedding (frozen) + LR,1.0,balanced,0.5915584410201585
+MiniLM sentence embedding (frozen) + LR,3.0,none,0.634227976037587
+MiniLM sentence embedding (frozen) + LR,3.0,balanced,0.6013864508253145
+MiniLM sentence embedding (frozen) + LR,10.0,none,0.6344340601358709
+MiniLM sentence embedding (frozen) + LR,10.0,balanced,0.603794122354491
+MiniLM sentence embedding (frozen) + LR,30.0,none,0.6313092174007525
+MiniLM sentence embedding (frozen) + LR,30.0,balanced,0.609124567645265
